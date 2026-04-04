@@ -1,0 +1,15 @@
+{
+  "name": "@elizaos/plugin-safeagent",
+  "version": "1.0.0",
+  "description": "Token safety checks for ElizaOS agents. Prevents buying honeypots, rug pulls, and scam tokens. 6 EVM chains, 17 scam patterns, honeypot simulation.",
+  "main": "src/index.ts",
+  "keywords": ["elizaos", "plugin", "token-safety", "honeypot", "scam", "defi", "mcp"],
+  "author": "CryptoGen Security <Cryptogen@zohomail.eu>",
+  "license": "MIT",
+  "peerDependencies": {
+    "@elizaos/core": ">=0.2.0"
+  },
+  "dependencies": {
+    "node-fetch": "^3.0.0"
+  }
+}
