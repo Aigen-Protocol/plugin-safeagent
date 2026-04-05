@@ -5,7 +5,7 @@ Token safety oracle for ElizaOS agents. Prevents buying honeypots, rug pulls, an
 ## Install
 
 ```bash
-npm install CryptoGenesisSecurity/erc-token-safety-score
+npm install Aigen-Protocol/erc-token-safety-score
 ```
 
 ## Usage
@@ -38,4 +38,4 @@ Automatically blocks trades on dangerous tokens (score < 40) and warns on risky 
 - 6 chains: Base, Ethereum, Arbitrum, Optimism, Polygon, BSC
 
 ## Standard
-Implements [ERC Token Safety Score](https://github.com/CryptoGenesisSecurity/erc-token-safety-score).
+Implements [ERC Token Safety Score](https://github.com/Aigen-Protocol/erc-token-safety-score).
