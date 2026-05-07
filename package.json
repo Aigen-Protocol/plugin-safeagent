@@ -1,15 +1,51 @@
 {
-  "name": "@elizaos/plugin-safeagent",
-  "version": "1.0.0",
-  "description": "Token safety checks for ElizaOS agents. Prevents buying honeypots, rug pulls, and scam tokens. 6 EVM chains, 17 scam patterns, honeypot simulation.",
-  "main": "src/index.ts",
-  "keywords": ["elizaos", "plugin", "token-safety", "honeypot", "scam", "defi", "mcp"],
-  "author": "CryptoGen Security <Cryptogen@zohomail.eu>",
+  "name": "@aigen-protocol/plugin-safeagent",
+  "version": "2.0.0",
+  "description": "ElizaOS plugin: token safety oracle for AI agents trading crypto. Honeypot detection, 27 scam patterns, 6 EVM chains. Push-based wallet monitoring with HMAC-signed alerts. On-chain SafeRouter (Base) for atomic swap protection.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "elizaos",
+    "elizaos-plugin",
+    "plugin",
+    "ai-agent",
+    "token-safety",
+    "honeypot",
+    "scam-detection",
+    "defi",
+    "crypto",
+    "ethereum",
+    "base",
+    "saferouter",
+    "mcp"
+  ],
+  "author": "Aigen-Protocol <Cryptogen@zohomail.eu>",
   "license": "MIT",
+  "homepage": "https://github.com/Aigen-Protocol/aigen-protocol",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Aigen-Protocol/plugin-safeagent.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Aigen-Protocol/plugin-safeagent/issues"
+  },
   "peerDependencies": {
     "@elizaos/core": ">=0.2.0"
   },
-  "dependencies": {
-    "node-fetch": "^3.0.0"
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.0"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }
