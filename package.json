@@ -1,5 +1,5 @@
 {
-  "name": "@aigen-protocol/plugin-safeagent",
+  "name": "safeagent-elizaos-plugin",
   "version": "2.0.0",
   "description": "ElizaOS plugin: token safety oracle for AI agents trading crypto. Honeypot detection, 27 scam patterns, 6 EVM chains. Push-based wallet monitoring with HMAC-signed alerts. On-chain SafeRouter (Base) for atomic swap protection.",
   "main": "dist/index.js",

@@ -1,4 +1,4 @@
-# @aigen-protocol/plugin-safeagent
+# safeagent-elizaos-plugin
 
 ElizaOS plugin: token safety oracle for AI agents trading crypto.
 
@@ -10,13 +10,13 @@ ElizaOS plugin: token safety oracle for AI agents trading crypto.
 ## Install
 
 ```bash
-npm install @aigen-protocol/plugin-safeagent
+npm install safeagent-elizaos-plugin
 ```
 
 ## Usage
 
 ```typescript
-import safeAgentPlugin from "@aigen-protocol/plugin-safeagent";
+import safeAgentPlugin from "safeagent-elizaos-plugin";
 import { AgentRuntime } from "@elizaos/core";
 
 const agent = new AgentRuntime({

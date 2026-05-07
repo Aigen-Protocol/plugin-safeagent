@@ -1,5 +1,5 @@
 /**
- * @aigen-protocol/plugin-safeagent
+ * safeagent-elizaos-plugin
  *
  * ElizaOS plugin exposing the AIGEN safety stack to ElizaOS agents:
  *
